@@ -31,6 +31,13 @@ Short motoru video üreten bir yapay zekâ değil, bir kurgucudur: sen ham gör�
 
 Yapan: Furkan Cavlak (yapay zekâ üzerine Türkçe YouTube kanalı).
 
+> **Bu sürüm hakkında:** Bu depo, Furkan Cavlak'ın açık kaynak (MIT) projesi
+> [furkancavlak/claude-shorts-editor](https://github.com/furkancavlak/claude-shorts-editor)
+> temel alınarak uyarlanmıştır. Asıl emek ve lisans ona aittir (`LICENSE`).
+> Bu sürümdeki değişiklikler:
+> - Windows için çift tıklamalı kurulum dosyaları eklendi: `KUR.cmd` / `KUR2.cmd`, `kur.ps1`, `kur2.ps1`
+>   (her indirmeden önce sorar, hiçbir şey silmez; günlüğü `kurulum-gunluk*.txt` dosyasına yazar).
+
 ## Ne değildir
 - **Görüntü üretmez.** Videodaki her kare senin verdiğin kayıttan gelir. Kaydın yoksa video da yok.
 - **Bir video zaman alır.** Bir video ajanın yaklaşık 25–30 dakikasını alır (denemelerde bir iş 12 ile 38 dakika arası sürdü; kısa sürenler düz çıktı). O sırada Claude Code sohbetin açık kalır. Uzun bir kayıtta buna konuşmayı yazıya dökme süresi eklenir (aşağıda "Yazıya dökme ne kadar sürer").

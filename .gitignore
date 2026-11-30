@@ -32,3 +32,7 @@ ehthumbs.db
 desktop.ini
 .DS_Store
 $RECYCLE.BIN/
+
+# kur.ps1 / kur2.ps1 günlükleri
+kurulum-gunluk*.txt
+kur2-hata.txt
